@@ -1,0 +1,37 @@
+series,week_ahead,first_day,last_day,forecast
+All requests,1,2026-12-01,2026-12-07,78475.0
+All requests,2,2026-12-08,2026-12-14,78338.0
+All requests,3,2026-12-15,2026-12-21,77972.0
+All requests,4,2026-12-22,2026-12-28,68422.0
+Heat & hot water,1,2026-12-01,2026-12-07,12572.0
+Heat & hot water,2,2026-12-08,2026-12-14,12108.0
+Heat & hot water,3,2026-12-15,2026-12-21,11829.0
+Heat & hot water,4,2026-12-22,2026-12-28,9476.0
+Housing conditions,1,2026-12-01,2026-12-07,12031.0
+Housing conditions,2,2026-12-08,2026-12-14,12149.0
+Housing conditions,3,2026-12-15,2026-12-21,12023.0
+Housing conditions,4,2026-12-22,2026-12-28,9643.0
+Noise,1,2026-12-01,2026-12-07,13665.0
+Noise,2,2026-12-08,2026-12-14,13277.0
+Noise,3,2026-12-15,2026-12-21,12193.0
+Noise,4,2026-12-22,2026-12-28,11329.0
+Parks & trees,1,2026-12-01,2026-12-07,1354.0
+Parks & trees,2,2026-12-08,2026-12-14,1369.0
+Parks & trees,3,2026-12-15,2026-12-21,1504.0
+Parks & trees,4,2026-12-22,2026-12-28,1131.0
+Public safety & homelessness,1,2026-12-01,2026-12-07,2584.0
+Public safety & homelessness,2,2026-12-08,2026-12-14,2540.0
+Public safety & homelessness,3,2026-12-15,2026-12-21,2474.0
+Public safety & homelessness,4,2026-12-22,2026-12-28,2063.0
+Sanitation & environment,1,2026-12-01,2026-12-07,4986.0
+Sanitation & environment,2,2026-12-08,2026-12-14,4903.0
+Sanitation & environment,3,2026-12-15,2026-12-21,4857.0
+Sanitation & environment,4,2026-12-22,2026-12-28,3809.0
+Streets & infrastructure,1,2026-12-01,2026-12-07,5852.0
+Streets & infrastructure,2,2026-12-08,2026-12-14,5862.0
+Streets & infrastructure,3,2026-12-15,2026-12-21,6109.0
+Streets & infrastructure,4,2026-12-22,2026-12-28,5285.0
+Vehicles & parking,1,2026-12-01,2026-12-07,19644.0
+Vehicles & parking,2,2026-12-08,2026-12-14,19587.0
+Vehicles & parking,3,2026-12-15,2026-12-21,19981.0
+Vehicles & parking,4,2026-12-22,2026-12-28,16878.0

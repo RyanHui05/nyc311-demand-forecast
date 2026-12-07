@@ -1,0 +1,133 @@
+{
+  "selected": "gbm",
+  "rank_in_2026_by_mean_mase": 2,
+  "mean_mase_2026": {
+    "gbm_oracle_weather": 1.0034,
+    "gbm": 1.1127,
+    "ensemble_ets_gbm": 1.2214,
+    "snaive_4w": 1.4044,
+    "snaive_1w": 1.4918,
+    "last_year": 1.5187,
+    "ets": 1.5442
+  },
+  "pooled_wape_2026": {
+    "ensemble_ets_gbm": 0.1392,
+    "ets": 0.1775,
+    "gbm": 0.128,
+    "gbm_oracle_weather": 0.1083,
+    "last_year": 0.1819,
+    "snaive_1w": 0.1702,
+    "snaive_4w": 0.1574
+  },
+  "dm_2026": [
+    {
+      "vs": "gbm_oracle_weather",
+      "DM statistic": 3.4412,
+      "p-value": 0.0013
+    },
+    {
+      "vs": "ensemble_ets_gbm",
+      "DM statistic": -1.9642,
+      "p-value": 0.0558
+    },
+    {
+      "vs": "snaive_4w",
+      "DM statistic": -4.4894,
+      "p-value": 0.0001
+    },
+    {
+      "vs": "snaive_1w",
+      "DM statistic": -4.7278,
+      "p-value": 0.0
+    },
+    {
+      "vs": "last_year",
+      "DM statistic": -8.7648,
+      "p-value": 0.0
+    },
+    {
+      "vs": "ets",
+      "DM statistic": -3.6198,
+      "p-value": 0.0008
+    }
+  ],
+  "coverage_90": {
+    "fixed": 0.865,
+    "rolling": 0.8756
+  },
+  "coverage_by_series": {
+    "fixed": {
+      "All requests": 91.1,
+      "Noise": 97.0,
+      "Heat & hot water": 91.2,
+      "Housing conditions": 87.9,
+      "Vehicles & parking": 86.1,
+      "Streets & infrastructure": 76.7,
+      "Sanitation & environment": 82.9,
+      "Public safety & homelessness": 79.6,
+      "Parks & trees": 86.0
+    },
+    "rolling": {
+      "All requests": 89.0,
+      "Noise": 96.5,
+      "Heat & hot water": 88.2,
+      "Housing conditions": 88.7,
+      "Vehicles & parking": 87.5,
+      "Streets & infrastructure": 81.0,
+      "Sanitation & environment": 85.2,
+      "Public safety & homelessness": 85.2,
+      "Parks & trees": 86.8
+    }
+  },
+  "weekly_ape_median_week1": {
+    "gbm": {
+      "All requests": 3.9,
+      "Noise": 7.1,
+      "Heat & hot water": 15.2,
+      "Housing conditions": 4.6,
+      "Vehicles & parking": 2.9,
+      "Streets & infrastructure": 9.2,
+      "Sanitation & environment": 5.4,
+      "Public safety & homelessness": 9.6,
+      "Parks & trees": 15.9
+    },
+    "snaive_1w": {
+      "All requests": 5.1,
+      "Noise": 9.6,
+      "Heat & hot water": 22.3,
+      "Housing conditions": 4.7,
+      "Vehicles & parking": 3.8,
+      "Streets & infrastructure": 10.6,
+      "Sanitation & environment": 8.7,
+      "Public safety & homelessness": 9.3,
+      "Parks & trees": 18.1
+    }
+  },
+  "weekly_ape_median_week4": {
+    "gbm": {
+      "All requests": 3.9,
+      "Noise": 8.4,
+      "Heat & hot water": 20.4,
+      "Housing conditions": 7.2,
+      "Vehicles & parking": 5.3,
+      "Streets & infrastructure": 15.5,
+      "Sanitation & environment": 6.4,
+      "Public safety & homelessness": 13.4,
+      "Parks & trees": 18.5
+    },
+    "snaive_1w": {
+      "All requests": 4.6,
+      "Noise": 11.5,
+      "Heat & hot water": 50.3,
+      "Housing conditions": 8.5,
+      "Vehicles & parking": 6.8,
+      "Streets & infrastructure": 17.9,
+      "Sanitation & environment": 7.9,
+      "Public safety & homelessness": 15.9,
+      "Parks & trees": 28.0
+    }
+  },
+  "test_origins": 45,
+  "test_first_origin": "2025-12-28",
+  "test_last_target": "2026-11-29"
+}

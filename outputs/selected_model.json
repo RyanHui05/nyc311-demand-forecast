@@ -1,0 +1,42 @@
+{
+  "selected_model": "gbm",
+  "rule": "lowest mean MASE across series, 2024-2025 backtest, oracle excluded",
+  "ranking": [
+    {
+      "model": "gbm",
+      "mean_mase": 0.8681,
+      "mean_wape": 0.1813,
+      "worst_series_mase": 0.9541
+    },
+    {
+      "model": "ensemble_ets_gbm",
+      "mean_mase": 0.8969,
+      "mean_wape": 0.1878,
+      "worst_series_mase": 1.0098
+    },
+    {
+      "model": "ets",
+      "mean_mase": 1.0535,
+      "mean_wape": 0.2214,
+      "worst_series_mase": 1.252
+    },
+    {
+      "model": "snaive_4w",
+      "mean_mase": 1.071,
+      "mean_wape": 0.2272,
+      "worst_series_mase": 1.3396
+    },
+    {
+      "model": "snaive_1w",
+      "mean_mase": 1.1668,
+      "mean_wape": 0.2438,
+      "worst_series_mase": 1.371
+    },
+    {
+      "model": "last_year",
+      "mean_mase": 1.1868,
+      "mean_wape": 0.2506,
+      "worst_series_mase": 1.2898
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "selected": "gbm",
+  "ranking": [
+    {
+      "model": "gbm_oracle_weather",
+      "mean_mase": 0.7813,
+      "mean_wape": 0.1555,
+      "worst_series_mase": 0.9223
+    },
+    {
+      "model": "gbm",
+      "mean_mase": 0.8681,
+      "mean_wape": 0.1813,
+      "worst_series_mase": 0.9541
+    },
+    {
+      "model": "ensemble_ets_gbm",
+      "mean_mase": 0.8969,
+      "mean_wape": 0.1878,
+      "worst_series_mase": 1.0098
+    },
+    {
+      "model": "ets",
+      "mean_mase": 1.0535,
+      "mean_wape": 0.2214,
+      "worst_series_mase": 1.252
+    },
+    {
+      "model": "snaive_4w",
+      "mean_mase": 1.071,
+      "mean_wape": 0.2272,
+      "worst_series_mase": 1.3396
+    },
+    {
+      "model": "snaive_1w",
+      "mean_mase": 1.1668,
+      "mean_wape": 0.2438,
+      "worst_series_mase": 1.371
+    },
+    {
+      "model": "last_year",
+      "mean_mase": 1.1868,
+      "mean_wape": 0.2506,
+      "worst_series_mase": 1.2898
+    }
+  ],
+  "pooled_wape": {
+    "ensemble_ets_gbm": 0.1318,
+    "ets": 0.1531,
+    "gbm": 0.1294,
+    "gbm_oracle_weather": 0.1144,
+    "last_year": 0.1747,
+    "snaive_1w": 0.1684,
+    "snaive_4w": 0.1521
+  },
+  "dm": [
+    {
+      "selected": "gbm",
+      "vs": "gbm_oracle_weather",
+      "mean loss difference": 0.0868,
+      "DM statistic": 8.0603,
+      "p-value": 0.0
+    },
+    {
+      "selected": "gbm",
+      "vs": "ensemble_ets_gbm",
+      "mean loss difference": -0.0288,
+      "DM statistic": -2.2232,
+      "p-value": 0.0285
+    },
+    {
+      "selected": "gbm",
+      "vs": "ets",
+      "mean loss difference": -0.1854,
+      "DM statistic": -6.9968,
+      "p-value": 0.0
+    },
+    {
+      "selected": "gbm",
+      "vs": "snaive_4w",
+      "mean loss difference": -0.203,
+      "DM statistic": -8.6448,
+      "p-value": 0.0
+    },
+    {
+      "selected": "gbm",
+      "vs": "snaive_1w",
+      "mean loss difference": -0.2988,
+      "DM statistic": -8.7426,
+      "p-value": 0.0
+    },
+    {
+      "selected": "gbm",
+      "vs": "last_year",
+      "mean loss difference": -0.3188,
+      "DM statistic": -11.1843,
+      "p-value": 0.0
+    }
+  ]
+}

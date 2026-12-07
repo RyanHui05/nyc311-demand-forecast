@@ -1,0 +1,4 @@
+check,detail,passed
+last day complete,"12,329 requests on 2026-11-30 = 101% of the usual Monday",True
+no missing days,0 days with zero requests,True
+category mapping stable,catch-all 'Other' share 0.7% in the last 28 days vs 0.7% in the year before,True
